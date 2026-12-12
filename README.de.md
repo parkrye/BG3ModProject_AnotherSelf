@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · **Deutsch** · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Fügt Baldur's Gate 3 einen neuen Ursprung hinzu: **"Ein anderes Ich"**.
 
@@ -36,3 +36,10 @@ Die Übersetzungen entstanden mit KI, Namen und Begriffe folgen den offiziellen 
 ## Bekannte Probleme
 - Die Vanilla-Geschichte des Dunklen Verlangens (Verlangen-Dialoge, die Bhaal-Handlung) setzt voraus, dass der Spieler das Verlangen ist; als Gefährte erscheint davon das meiste nicht.
 - Wirbst du bei voller Gruppe einen Vanilla-Gefährten an, fehlt das Dunkle Verlangen in der Auswahl "Wer geht ins Lager". Nutze "Gefährten entlassen" beim Verdorrten, um es zu entfernen.
+
+## Feedback · Fehler melden
+- Fehlerberichte, Vorschläge, Übersetzungskorrekturen: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — Formular wählen, es fragt das Nötige ab
+- Fragen und freies Feedback: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- Kommentare auf der Nexus-Seite sind ebenfalls willkommen.
+
+Jede Sprache ist willkommen. Alles wird bei der Vorbereitung der nächsten Version gelesen; Entscheidung und Ergebnis werden im Issue vermerkt.

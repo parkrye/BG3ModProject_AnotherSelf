@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · **Español (Latinoamérica)** · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Añade a Baldur's Gate 3 un nuevo origen: **«Otro yo»**.
 
@@ -36,3 +36,10 @@ Las traducciones se hicieron con IA, con nombres y términos ajustados a los ofi
 ## Problemas conocidos
 - La historia original del Ansia Oscura (diálogos del Ansia, la trama de Bhaal) da por hecho que el jugador es el Ansia, así que casi nada aparece cuando es compañero.
 - Al reclutar un compañero original con el grupo lleno, la opción de «a quién enviar al campamento» no incluye al Ansia Oscura. Usa «Despedir compañero» de Mustio para sacarlo.
+
+## Comentarios · reportar errores
+- Errores, sugerencias, correcciones de traducción: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — elige un formulario y te pedirá lo necesario
+- Preguntas y opiniones libres: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- También puedes dejar un comentario en la página de Nexus.
+
+Puedes escribir en cualquier idioma. Todo se lee al preparar la siguiente versión, y la decisión y el resultado quedan anotados en el issue.

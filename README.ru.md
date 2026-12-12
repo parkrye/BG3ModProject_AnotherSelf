@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **Русский** · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Добавляет в Baldur's Gate 3 новое происхождение — **«Другое Я»**.
 
@@ -36,3 +36,10 @@
 ## Известные проблемы
 - Ванильная история Темного соблазна (реплики Соблазна, сюжет Баала) рассчитана на то, что Соблазн — игрок, поэтому, когда он спутник, большая её часть не появляется.
 - Если отряд полон и вы вербуете ванильного спутника, в выборе «кого отправить в лагерь» Темного соблазна нет. Чтобы убрать его, используйте «Распустить спутника» у Иссохшего.
+
+## Отзывы · сообщения об ошибках
+- Ошибки, предложения, исправления перевода: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — выберите форму, и она подскажет, что указать
+- Вопросы и свободные отзывы: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- Можно также оставить комментарий на странице Nexus.
+
+Можно писать на любом языке. Всё прочитывается при подготовке следующей версии, а решение и результат отмечаются в issue.

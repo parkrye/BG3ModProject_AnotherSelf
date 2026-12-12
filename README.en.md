@@ -4,7 +4,7 @@
 [한국어](README.md) · **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Adds a new origin, **"Another Self"**, to Baldur's Gate 3.
 
@@ -36,3 +36,10 @@ Translations other than the original were made with AI, with place names and ter
 ## Known issues
 - The Dark Urge's vanilla story (Urge lines, the Bhaal plot) assumes the player is the Urge, so most of it doesn't appear when they're a companion.
 - When recruiting a vanilla companion with a full party, the "who goes to camp" choice doesn't list the Dark Urge. Use Withers' "Dismiss companion" to remove them.
+
+## Feedback · bug reports
+- Bug reports, suggestions, translation fixes: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — pick a form and it asks for what's needed
+- Questions and open feedback: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- Comments on the Nexus page are welcome too.
+
+Any language is fine. Everything is read when preparing the next version, and the decision and outcome are noted on the issue.

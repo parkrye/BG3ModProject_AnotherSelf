@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · **Português (Brasil)** · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Adiciona a Baldur's Gate 3 uma nova origem: **"Outro Eu"**.
 
@@ -36,3 +36,10 @@ As traduções foram feitas com IA, com nomes e termos ajustados aos oficiais do
 ## Problemas conhecidos
 - A história original do Impulso Sombrio (falas do Impulso, a trama de Bhaal) parte do princípio de que o jogador é o Impulso, então quase nada aparece quando ele é companheiro.
 - Ao recrutar um companheiro original com o grupo cheio, a escolha de "quem vai para o acampamento" não inclui o Impulso Sombrio. Use "Dispensar companheiro" de Funestus para tirá-lo.
+
+## Feedback · relatar bugs
+- Bugs, sugestões, correções de tradução: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — escolha um formulário e ele pede o que for preciso
+- Perguntas e opiniões livres: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- Comentários na página do Nexus também são bem-vindos.
+
+Pode escrever em qualquer idioma. Tudo é lido ao preparar a próxima versão, e a decisão e o resultado ficam registrados no issue.

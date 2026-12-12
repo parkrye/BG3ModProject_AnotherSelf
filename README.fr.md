@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · **Français**
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 Ajoute à Baldur's Gate 3 une nouvelle origine : **« Un autre soi »**.
 
@@ -36,3 +36,10 @@ Les traductions ont été faites par IA, avec les noms et termes alignés sur ce
 ## Problèmes connus
 - L'histoire d'origine des Sombres pulsions (répliques des pulsions, intrigue de Bhaal) suppose que le joueur incarne les pulsions ; en tant que compagnon, la plupart n'apparaît pas.
 - En recrutant un compagnon d'origine avec un groupe complet, le choix « qui envoyer au camp » ne propose pas les Sombres pulsions. Utilisez « Renvoyer le compagnon » auprès de Flétriss pour le retirer.
+
+## Retours · signaler un bug
+- Bugs, suggestions, corrections de traduction : [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — choisissez un formulaire, il demande ce qu'il faut
+- Questions et avis libres : [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- Les commentaires sur la page Nexus sont aussi les bienvenus.
+
+Toutes les langues sont acceptées. Tout est lu lors de la préparation de la version suivante, et la décision et le résultat sont notés dans l'issue.

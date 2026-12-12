@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 为《博德之门3》加入新的起源角色 **“另一个自我”**。
 
@@ -36,3 +36,10 @@
 ## 已知问题
 - 邪念的原版剧情（邪念台词、巴尔主线）以玩家本人是邪念为前提，作为同伴时大部分不会出现。
 - 队伍已满时招募原版同伴所出现的“送谁回营地”选项中没有邪念。要让邪念离队，请使用守墓人的“解散同伴”。
+
+## 反馈 · 错误报告
+- 错误报告、功能建议、翻译修正：[GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) —— 选择表单即可看到需要填写的项目
+- 提问与自由讨论：[GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- 也可以在 Nexus 页面留言。
+
+任何语言都可以。准备下一版本时会阅读所有反馈，并在 Issue 中记录是否采纳及处理结果。

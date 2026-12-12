@@ -4,7 +4,7 @@
 **한국어** · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27467 · **Issues**: [BG3ModProject_AnotherSelf/issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) · **Discussions**: [BG3ModProject_AnotherSelf/discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
 
 발더스 게이트 3에 오리진 **'또다른 인물'** 을 추가합니다.
 
@@ -36,3 +36,10 @@
 ## 알려진 문제
 - 어두운 충동의 바닐라 이야기(충동 대사 · 바알 줄거리)는 플레이어가 충동일 때를 전제로 짜여 있어, 동료로 둔 경우 대부분 나오지 않습니다.
 - 일행이 가득 찬 상태에서 바닐라 동료를 영입할 때 나오는 '누구를 야영지로 보낼까' 선택지에 어두운 충동은 없습니다. 충동을 빼려면 위더스의 '동료 해산'을 쓰세요.
+
+## 의견 · 버그 제보
+- 버그 제보 · 기능 제안 · 번역 지적: [GitHub Issues](https://github.com/parkrye/BG3ModProject_AnotherSelf/issues/new/choose) — 양식을 고르면 필요한 항목이 나옵니다
+- 질문 · 자유로운 의견: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_AnotherSelf/discussions)
+- 넥서스 페이지 댓글로 남겨도 됩니다.
+
+어느 언어로 써도 됩니다. 받은 의견은 다음 버전을 준비할 때 모두 읽고, 반영 여부와 결과를 이슈에 남깁니다.
